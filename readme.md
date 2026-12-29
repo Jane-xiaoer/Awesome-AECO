@@ -471,6 +471,10 @@ AECO stands for Architecture, Engineering, Construction, and Operations. It refe
   Checks 2D DXF drawings of sheet-metal parts, such as steel connection plates and brackets, before laser or CNC cutting: open outlines, lines drawn twice, holes too small for the sheet, narrow webs and dimensions that don't match the drawn length. Runs in the browser without uploading the file, as a Python command and as an MCP server.
   *Website: [tunasahin.com](https://tunasahin.com/projects/dxf-check/) · GitHub: [tunassahin/dxf-check](https://github.com/tunassahin/dxf-check)*
 
+- **Xiaoer Omia**
+  Local Mac/Windows viewer for 2D DWG/DXF (layers, vector PDF), STEP, SKP, Rhino, GH, Blender & CDR without uploads; 5 shared pro files free, $19.90 once.
+  *Website: [xiaoeromia.com/dwg-viewer](https://xiaoeromia.com/dwg-viewer)*
+
 ## Revit Plugins & Extensions
 
 - **pyRevit**
