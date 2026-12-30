@@ -273,6 +273,10 @@ AECO stands for Architecture, Engineering, Construction, and Operations. It refe
   iPhone app that scans rooms with the LiDAR sensor and turns them into floor plans with approximate dimensions, without an account. Scanning and single-room PDFs are free, while DXF and IFC4 export are one-time purchases.
   *Website: [floorprint.pages.dev](https://floorprint.pages.dev/floorprint/en/)*
 
+- **OpenConstructionDesign**
+  Open-source CAD-BIM editor for Windows, macOS and Linux that reads and writes IFC. AI agents can connect to it over MCP.
+  *Website: [openconstructiondesign.com](https://openconstructiondesign.com/) · GitHub: [datadrivenconstruction/OpenConstructionDesign](https://github.com/datadrivenconstruction/OpenConstructionDesign)*
+
 ## CAD (Computer-Aided Design)
 
 - **FreeCAD**
@@ -470,6 +474,10 @@ AECO stands for Architecture, Engineering, Construction, and Operations. It refe
 - **dxf-check**
   Checks 2D DXF drawings of sheet-metal parts, such as steel connection plates and brackets, before laser or CNC cutting: open outlines, lines drawn twice, holes too small for the sheet, narrow webs and dimensions that don't match the drawn length. Runs in the browser without uploading the file, as a Python command and as an MCP server.
   *Website: [tunasahin.com](https://tunasahin.com/projects/dxf-check/) · GitHub: [tunassahin/dxf-check](https://github.com/tunassahin/dxf-check)*
+
+- **Scale Converter**
+  Free browser calculator for converting between architectural drawing scales and real dimensions. It accepts feet, inches and fractions, calculates print zoom and provides a printable check line to verify the scale of a plan.
+  *Website: [scaleconverter.org](https://scaleconverter.org/architectural-scale-converter)*
 
 - **Xiaoer Omia**
   Local Mac/Windows viewer for 2D DWG/DXF (layers, vector PDF), STEP, SKP, Rhino, GH, Blender & CDR without uploads; 5 shared pro files free, $19.90 once.
@@ -820,6 +828,10 @@ AECO stands for Architecture, Engineering, Construction, and Operations. It refe
 - **fenestration-code-tools**
   TypeScript library of window code checks for US projects: IRC R310 egress clear opening, California Title 24 (2025) window U-factor and SHGC limits by ZIP code, and U-factor, R-value and design-pressure unit conversions. Each value is tested against its source data file; MIT licensed.
   *Website: [nexwd.com](https://nexwd.com/en/tools) · GitHub: [aigoup/fenestration-code-tools](https://github.com/aigoup/fenestration-code-tools)*
+
+- **Dew Point Calculator**
+  Browser-based calculator that works out the dew point from air temperature and relative humidity, in °C or °F, and compares it with the temperature of a wall, window or pipe to show whether water can form there. Shows the formula and its source.
+  *Website: [traqxsoftware.com](https://traqxsoftware.com/dew-point-calculator)*
 
 ## Parametric & Computational Design
 
@@ -1758,6 +1770,10 @@ AECO stands for Architecture, Engineering, Construction, and Operations. It refe
 - **HomeCostCalcPro**
   Free website with 24 calculators for estimating home building, renovation, and repair costs.
   *Website: [homecostcalcpro.com](https://homecostcalcpro.com)*
+
+- **Concrete Quantity**
+  77 free concrete calculators for quantity takeoff and materials estimation for slabs, footings, walls, columns and stairs, with formulas, worked examples and imperial and metric units; no signup.
+  *Website: [concretequantity.com](https://concretequantity.com)*
 
 ## Open-Source ERP & Business Operations
 
