@@ -473,7 +473,7 @@ AECO stands for Architecture, Engineering, Construction, and Operations. It refe
 
 - **Xiaoer Omia**
   Local Mac/Windows viewer for 2D DWG/DXF (layers, vector PDF), STEP, SKP, Rhino, GH, Blender & CDR without uploads; 5 shared pro files free, $19.90 once.
-  *Website: [xiaoeromia.com/dwg-viewer](https://xiaoeromia.com/dwg-viewer)*
+  *Website: [xiaoeromia.com](https://xiaoeromia.com/dwg-viewer)*
 
 ## Revit Plugins & Extensions
 
